@@ -1,0 +1,11 @@
+ id |        title         |                description                |   status    | priority |         created_at         |         updated_at         
+----+----------------------+-------------------------------------------+-------------+----------+----------------------------+----------------------------
+  1 | Setup PostgreSQL     | Install and configure PostgreSQL database | DONE        | HIGH     | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  2 | Configure Nginx      | Setup Nginx as reverse proxy with SSL     | DONE        | HIGH     | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  3 | Create Backend API   | Implement REST API with Express.js        | IN_PROGRESS | HIGH     | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  4 | Build Frontend       | Create Task Board UI                      | IN_PROGRESS | MEDIUM   | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  5 | Test HTTPS           | Verify SSL certificate works              | TODO        | MEDIUM   | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  6 | Write Documentation  | Complete ANALYSIS.md                      | TODO        | LOW      | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+  7 | Deploy to Production | Final deployment and testing              | TODO        | HIGH     | 2026-01-19 03:53:41.857129 | 2026-01-19 03:53:41.857129
+(7 rows)
+
